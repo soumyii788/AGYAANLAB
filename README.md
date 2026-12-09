@@ -1,4 +1,5 @@
 # AGYAAN LAB — AI Research Intelligence Platform
+https://agyaanlab-frontend.onrender.com/
 
 > **"Don't just find answers. Discover what's missing."**
 
