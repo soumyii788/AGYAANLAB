@@ -175,7 +175,7 @@ The backend test suite (`python manage.py test accounts research common`) verifi
 - Authenticated profile retrieval
 - `ResearchProject` model creation and owner relationship
 - Filtering projects by domain, status, and query
-- Note creation and pinning
+- Note creation and pinnings
 
 ```text
 Found 7 test(s).
