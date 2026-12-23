@@ -1,7 +1,7 @@
 # AGYAAN LAB — AI Research Intelligence Platform
 https://agyaanlab-frontend.onrender.com/
 
-> **"Don't just find answers. Discover what's missing."**
+> "Don't just find answers. Discover what's missing."
 
 AGYAAN LAB is an AI-native research intelligence platform that maps scientific consensus, cross-domain literature, and identifies critical **negative space** — the unaddressed hypotheses, missing benchmarks, and contradictory claims that existing publications leave behind.
 
